@@ -1,33 +1,33 @@
-# Contributor Covenant Code of Conduct
+# 貢獻者公約行為準則
 
-## Our Pledge
+## 我們的承諾
 
-We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
+作為成員、貢獻者與領導者，我們承諾讓社群參與成為一種免於騷擾的體驗，無論年齡、體型、可見或不可見的殘疾、族裔、性別特徵、性別認同與表達、經驗程度、教育、社經地位、國籍、外貌、種族、種姓、膚色、宗教，或性傾向與性認同。
 
-We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community focused on the regeneration of life.
+我們承諾以促進開放、友善、多元、包容與健康社群的方式行動與互動，並聚焦於生命的再生。
 
-## Our Standards
+## 我們的標準
 
-Examples of behavior that contributes to a positive environment:
+有助於創造正向環境的行為包括：
 
-* Demonstrating empathy and kindness toward other people
-* Being respectful of differing opinions, viewpoints, and experiences
-* Giving and gracefully accepting constructive feedback
-* Accepting responsibility and apologizing to those affected by our mistakes
-* Focusing on what is best not just for us as individuals, but for the overall community and for living systems
+* 對他人展現同理心與善意
+* 尊重不同意見、觀點與經驗
+* 給予並優雅地接受建設性回饋
+* 為自己的錯誤負責，並向受影響者道歉
+* 關注不僅對個人，更對整體社群與生命系統最有益的事
 
-Examples of unacceptable behavior:
+不可接受的行為包括：
 
-* The use of sexualized language or imagery, and sexual attention or advances of any kind
-* Trolling, insulting or derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others’ private information without explicit permission
-* Other conduct which could reasonably be considered inappropriate in a professional setting
+* 使用性暗示語言或影像，以及任何形式的性關注或性邀約
+* 惡意挑釁、侮辱或貶低性評論，以及人身或政治攻擊
+* 公開或私下的騷擾
+* 未經明確許可發布他人的私人資訊
+* 其他在專業場合中合理被認為不適當的行為
 
-## Enforcement
+## 執行
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers. All complaints will be reviewed and investigated promptly and fairly.
+如有虐待、騷擾或其他不可接受行為的事例，可向專案維護者回報。所有投訴將被及時且公正地審查與調查。
 
-## Attribution
+## 出處
 
-This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org), version 2.1.
+本行為準則改編自 [Contributor Covenant](https://www.contributor-covenant.org) 第 2.1 版。
