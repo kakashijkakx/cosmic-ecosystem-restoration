@@ -1,21 +1,21 @@
-# Related Projects & References
+# 相關專案與參考資料
 
-A curated list of open-source projects, frameworks, and resources related to planetary and ecosystem restoration.
+與行星及生態系統復育相關的開源專案、框架與資源精選列表。
 
-## GitHub Repositories
+## GitHub 倉庫
 
-- [Planetary Restoration OS](https://github.com/therickyfoster/planetary-restoration-os) — Modular system for planetary healing, biosphere recovery plans, and regenerative infrastructure.
-- [Planetary Civilization Restoration Framework](https://github.com/InchaComisho/Planetary-Civilization-Restoration-Framework) — Integrated framework for planetary cooling, carbon fixation, and ecosystem regeneration.
-- Habitat restoration and metacommunity recovery models (various academic repositories).
-- Network-based ecosystem recovery strategies research code.
+- [Planetary Restoration OS](https://github.com/therickyfoster/planetary-restoration-os) — 用於行星療癒、生物圈復育計畫與再生基礎設施的模組化系統。
+- [Planetary Civilization Restoration Framework](https://github.com/InchaComisho/Planetary-Civilization-Restoration-Framework) — 整合行星降溫、碳固定與生態系統再生的框架。
+- 棲地復育與超集群復育模型（多個學術倉庫）。
+- 基於網絡的生態系統復育策略研究程式碼。
 
-## Concepts & Papers
+## 概念與論文
 
-- Trophic rewilding and restoration under novel biosphere conditions
-- "Greening the Universe" — Ecocentric visions for space expansion and ecosystem spreading
-- Planetary boundaries and Earth system restoration pathways
-- Regenerative agriculture, blue carbon, and large-scale ecological engineering
+- 營養級再野化與新型生物圈條件下的復育
+- 「綠化宇宙」——以生態為中心的太空擴張與生態系統擴散願景
+- 行星邊界與地球系統復育路徑
+- 再生農業、藍碳與大規模生態工程
 
-## Suggested Additions
+## 建議新增項目
 
-Feel free to open a PR to add more relevant open-source projects, datasets, or papers.
+歡迎透過 Pull Request 新增更多相關的開源專案、數據集或論文。
