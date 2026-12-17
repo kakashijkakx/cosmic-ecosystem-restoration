@@ -2,7 +2,7 @@
 
 **Open-source framework for restoring planetary biospheres and advancing cosmic-scale ecosystem regeneration.**
 
-> Vietnamese original concept: *Phục hồi hệ sinh thái vũ trụ*
+> *Cosmic Ecosystem Restoration*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
