@@ -1,34 +1,34 @@
-# Curated Resources & Links
+# 精選資源與連結
 
-## Open Data & Monitoring
+## 開放數據與監測
 
-- Global Forest Watch / Hansen tree cover data
-- Copernicus / ESA Earth Observation data
-- GBIF (Global Biodiversity Information Facility)
-- SoilGrids and other soil datasets
+- Global Forest Watch / Hansen 林木覆蓋數據
+- Copernicus / ESA 地球觀測數據
+- GBIF（全球生物多樣性資訊設施）
+- SoilGrids 及其他土壤數據集
 - NASA Earthdata
 
-## Restoration Networks & Organizations
+## 復育網絡與組織
 
 - Society for Ecological Restoration (SER)
 - Global Landscapes Forum
-- IUCN Commission on Ecosystem Management
-- Local and indigenous-led restoration initiatives (add specific ones)
+- IUCN 生態系統管理委員會
+- 在地與原住民主導的復育倡議（請補充具體項目）
 
-## Key Concepts & Reading
+## 關鍵概念與閱讀
 
-- Planetary Boundaries framework
-- Trophic rewilding literature
-- Regenerative agriculture principles
-- "Greening the Universe" and ecocentric space ethics discussions
-- Network-based approaches to ecosystem recovery
+- 行星邊界框架
+- 營養級再野化文獻
+- 再生農業原則
+- 「綠化宇宙」與以生態為中心的太空倫理討論
+- 基於網絡的生態系統復育方法
 
-## Tools & Platforms
+## 工具與平台
 
-- Open-source remote sensing toolkits (e.g. Google Earth Engine scripts, QGIS)
-- Ecological modeling frameworks (various R / Python packages)
-- Regenerative project registries and impact tracking platforms
+- 開源遙感工具包（例如 Google Earth Engine 腳本、QGIS）
+- 生態建模框架（各種 R / Python 套件）
+- 再生專案登錄與影響追蹤平台
 
-## How to Contribute
+## 如何貢獻
 
-Please add high-quality, preferably open-access resources via Pull Request. Include a short description and why it is relevant.
+請透過 Pull Request 新增高品質、優先開放取得的資源。請附上簡短描述與相關性說明。
