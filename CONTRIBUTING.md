@@ -1,34 +1,34 @@
-# Contributing to Cosmic Ecosystem Restoration
+# 如何貢獻至宇宙生態系統復育專案
 
-Thank you for your interest in contributing! This project aims to build open knowledge and tools for planetary and cosmic-scale ecosystem restoration.
+感謝您有興趣參與貢獻！本專案旨在建立開放的知識與工具，支持行星與宇宙尺度的生態系統復育。
 
-## How to Contribute
+## 貢獻方式
 
-1. **Fork** the repository
-2. Create a new branch (`git checkout -b feature/your-idea`)
-3. Make your changes
-4. Commit with a clear message
-5. Push to your fork and open a **Pull Request**
+1. **Fork** 本倉庫
+2. 建立新分支（`git checkout -b feature/your-idea`）
+3. 進行修改
+4. 使用清楚的訊息提交（commit）
+5. 推送到您的 fork，並開啟 **Pull Request**
 
-## What We Welcome
+## 我們歡迎的內容
 
-- Research notes, papers, and summaries in `docs/`
-- Ecological or climate models in `models/`
-- Practical restoration blueprints (cities, biomes, planetary plans) in `blueprints/`
-- Scripts, monitoring tools, or software in `tools/`
-- Governance ideas, DAO designs, or decision frameworks in `governance/`
-- Curated resources, datasets, and links in `resources/`
-- Improvements to documentation and structure
+- `docs/` 中的研究筆記、論文與摘要
+- `models/` 中的生態或氣候模型
+- `blueprints/` 中的實務復育藍圖（城市、生物群系、行星尺度）
+- `tools/` 中的腳本、監測工具或軟體
+- `governance/` 中的治理構想、DAO 設計或決策框架
+- `resources/` 中的精選資源、數據集與連結
+- 文件與結構的改善
 
-## Guidelines
+## 準則
 
-- Keep content in **English** (translations are welcome as additional files)
-- Prefer open licenses and cite sources
-- Be respectful and collaborative
-- Focus on regenerative, life-affirming approaches
+- 內容請使用**繁體中文**（其他語言歡迎作為附加檔案）
+- 優先使用開放授權，並註明來源
+- 保持尊重與協作精神
+- 聚焦於再生、肯定生命的方法
 
-## Questions?
+## 有問題？
 
-Open an Issue to discuss ideas before submitting large changes.
+在提交較大變更前，可先開 Issue 討論想法。
 
-Together we restore life — on Earth and beyond.
+讓我們一起復育生命——在地球，也在更遠的地方。
