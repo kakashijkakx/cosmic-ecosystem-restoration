@@ -1,19 +1,19 @@
-# Models
+# 模型
 
-Ecological, climate, and systems models related to ecosystem restoration.
+與生態系統復育相關的生態、氣候與系統模型。
 
-## Types of Models Welcome
+## 歡迎的模型類型
 
-- Species interaction / food-web models
-- Habitat and metacommunity recovery simulations
-- Carbon cycle and soil regeneration models
-- Climate restoration scenario models
-- Simple Python / R / Julia scripts for ecological dynamics
+- 物種互動 / 食物網模型
+- 棲地與超集群復育模擬
+- 碳循環與土壤再生模型
+- 氣候復育情境模型
+- 簡單的 Python / R / Julia 生態動態腳本
 
-## Guidelines
+## 準則
 
-- Prefer open-source languages and clear documentation
-- Include assumptions, parameters, and example outputs where possible
-- Link to original papers or data sources
+- 優先使用開源語言與清楚文件
+- 盡可能包含假設、參數與範例輸出
+- 連結原始論文或數據來源
 
-Place each model in its own subfolder when it grows beyond a single file.
+當模型超出單一檔案時，請放在自己的子資料夾中。
