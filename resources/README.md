@@ -1,13 +1,13 @@
-# Resources
+# 資源
 
-Curated links, datasets, books, courses, and external references useful for cosmic and planetary ecosystem restoration.
+對宇宙與行星生態系統復育有用的精選連結、數據集、書籍、課程與外部參考資料。
 
-## Categories (suggested)
+## 建議類別
 
-- Datasets (biodiversity, climate, land use, remote sensing)
-- Open educational materials
-- Key organizations and networks
-- Recommended reading and papers
-- Tools and platforms from other projects
+- 數據集（生物多樣性、氣候、土地利用、遙感）
+- 開放教育材料
+- 關鍵組織與網絡
+- 推薦閱讀與論文
+- 其他專案的工具與平台
 
-Add new resources via Pull Request with a short description and link.
+請透過 Pull Request 新增資源，並附上簡短描述與連結。
