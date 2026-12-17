@@ -1,25 +1,25 @@
-# Notes on Simple Ecosystem Recovery Models
+# 簡單生態系統復育模型筆記
 
-This file collects high-level ideas and references for modeling ecosystem recovery. Actual code can be added later in subfolders.
+本檔案收集關於生態系統復育建模的高層次構想與參考資料。實際程式碼之後可加入子資料夾。
 
-## Useful Modeling Approaches
+## 有用的建模方法
 
-- **Metacommunity models** — How connected habitats recover after disturbance
-- **Food-web / trophic models** — Importance of keystone species and rewilding
-- **Hydrological + vegetation models** — Especially for wetlands and drylands
-- **Soil carbon dynamics** — Simple stock-and-flow models
-- **Network centrality approaches** — Prioritizing species or habitats for reintroduction
+- **超集群模型** — 連結棲地在干擾後如何復育
+- **食物網 / 營養級模型** — 關鍵種與再野化的重要性
+- **水文 + 植被模型** — 尤其適用於濕地與旱地
+- **土壤碳動態** — 簡單的存量與流量模型
+- **網絡中心性方法** — 優先選擇再引入的物種或棲地
 
-## Suggested Starting Points for Contributors
+## 貢獻者建議起點
 
-1. Implement a minimal metacommunity recovery simulation in Python or R
-2. Reproduce key figures from published network-based restoration papers
-3. Create a simple dashboard template for tracking restoration metrics
+1. 以 Python 或 R 實作最小型超集群復育模擬
+2. 重現已發表基於網絡復育論文的關鍵圖表
+3. 建立追蹤復育指標的簡單儀表板範本
 
-## References to Explore
+## 可探索的參考資料
 
-- Papers on habitat restoration and metacommunity recovery
-- Network-based restoration strategies literature
-- Open ecological modeling tutorials
+- 關於棲地復育與超集群復育的論文
+- 基於網絡的復育策略文獻
+- 開放生態建模教學
 
-Keep models transparent, well-documented, and preferably runnable with free tools.
+請保持模型透明、文件完善，並優先使用免費工具即可執行。
