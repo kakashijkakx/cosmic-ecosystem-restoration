@@ -1,18 +1,18 @@
-# Blueprints
+# 藍圖
 
-Practical restoration plans and templates.
+實務復育計畫與範本。
 
-## Planned Categories
+## 規劃類別
 
-- **City-level** — Regenerative urban recovery kits (water, soil, food, energy, biodiversity)
-- **Biome-level** — Forest, wetland, grassland, coastal, and arid ecosystem restoration plans
-- **Planetary-scale** — High-level strategies for biosphere recovery and climate repair
-- **Extraterrestrial** — Conceptual blueprints for establishing ecosystems on other worlds or habitats
+- **城市層級** — 再生都市復育工具包（水、土壤、糧食、能源、生物多樣性）
+- **生物群系層級** — 森林、濕地、草原、沿海與乾旱生態系統復育計畫
+- **行星尺度** — 生物圈復育與氣候修復的高層策略
+- **地外** — 在其他世界或棲息地建立生態系統的概念藍圖
 
-## How to Contribute a Blueprint
+## 如何貢獻藍圖
 
-1. Create a new Markdown file (e.g. `city-regenerative-kit.md` or `wetland-restoration.md`)
-2. Include: goals, steps, required resources, monitoring metrics, and references
-3. Keep language clear and actionable
+1. 建立新的 Markdown 檔案（例如 `city-regenerative-kit.md` 或 `wetland-restoration.md`）
+2. 包含：目標、步驟、所需資源、監測指標與參考資料
+3. 保持語言清楚且可執行
 
-Start simple. Even a short, well-structured plan is valuable.
+從簡單開始。即使是簡短且結構良好的計畫也很有價值。
