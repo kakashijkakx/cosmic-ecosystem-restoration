@@ -1,38 +1,38 @@
-# Project Vision
+# 專案願景
 
-## Phục hồi hệ sinh thái vũ trụ / Cosmic Ecosystem Restoration
+## 宇宙生態系統復育 / Cosmic Ecosystem Restoration
 
-### Purpose
+### 目的
 
-To create an open, collaborative knowledge base and toolkit that supports the regeneration of living systems — beginning with Earth’s biosphere and extending the principles of thriving ecosystems into the broader cosmos.
+建立一個開放、協作的知識庫與工具集，支持生命系統的再生——從地球生物圈開始，並將繁榮生態系統的原則延伸至更廣闊的宇宙。
 
-### Guiding Principles
+### 指導原則
 
-1. **Life-Centered** — Prioritize the flourishing of ecosystems and biodiversity.
-2. **Open & Forkable** — All knowledge and tools should be freely accessible and remixable.
-3. **Practical + Visionary** — Balance near-term Earth restoration with long-term cosmic possibilities.
-4. **Science-Based** — Ground work in ecological science, systems thinking, and emerging regenerative technologies.
-5. **Collaborative Stewardship** — Invite diverse contributors: scientists, engineers, indigenous knowledge holders, designers, and dreamers.
+1. **以生命為中心** — 優先促進生態系統與生物多樣性的繁榮。
+2. **開放且可分支** — 所有知識與工具應可自由取得、修改與再使用。
+3. **實務與願景並重** — 平衡近期的地球復育與長期的宇宙可能性。
+4. **以科學為基礎** — 立足於生態科學、系統思維與新興再生技術。
+5. **協作式守護** — 邀請多元貢獻者：科學家、工程師、原住民知識持有者、設計師與夢想家。
 
-### Scope
+### 範圍
 
-#### Near-term (Earth)
-- Soil regeneration and carbon sequestration
-- Biodiversity recovery and trophic rewilding
-- Water cycle restoration
-- Atmospheric and climate repair approaches
-- Regenerative cities and bioregional planning
+#### 近期（地球）
+- 土壤再生與碳固存
+- 生物多樣性復育與營養級再野化
+- 水循環恢復
+- 大氣與氣候修復方法
+- 再生城市與生物區域規劃
 
-#### Medium-term
-- Planetary-scale monitoring and decision systems
-- Decentralized funding and governance for restoration (DAOs, etc.)
-- Integration of AI, remote sensing, and ecological modeling
+#### 中期
+- 行星尺度的監測與決策系統
+- 用於復育的去中心化資金與治理（DAO 等）
+- 整合人工智慧、遙感與生態建模
 
-#### Long-term (Cosmic)
-- Principles for establishing self-sustaining ecosystems beyond Earth
-- Ethical frameworks for "greening the universe"
-- Lessons from Earth restoration applied to planetary engineering and space habitats
+#### 長期（宇宙）
+- 在地球之外建立自我維持生態系統的原則
+- 「綠化宇宙」的倫理框架
+- 將地球復育經驗應用於行星工程與太空棲息地
 
-### Inspiration
+### 靈感來源
 
-This project draws inspiration from real-world efforts in ecological restoration, planetary health, regenerative design, and visionary thinking about life in the cosmos.
+本專案受到生態復育、行星健康、再生設計，以及關於宇宙中生命的前瞻性思考所啟發。
