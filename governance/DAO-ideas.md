@@ -1,33 +1,33 @@
-# Decentralized Governance & Funding Ideas
+# 去中心化治理與資金構想
 
-Exploring how decentralized tools can support large-scale ecosystem restoration.
+探索去中心化工具如何支持大規模生態系統復育。
 
-## Possible Roles for DAOs / Web3 Tools
+## DAO / Web3 工具可能扮演的角色
 
-- Transparent funding of restoration projects
-- Verification of ecological outcomes (via oracles, remote sensing, community attestation)
-- Long-term stewardship incentives
-- Coordination across bioregions and nations
+- 透明資助復育專案
+- 驗證生態成果（透過預言機、遙感、社群認證）
+- 長期守護激勵
+- 跨生物區域與國家的協調
 
-## Design Principles
+## 設計原則
 
-1. **Impact over speculation** — Focus on real ecological results
-2. **Local sovereignty** — Decision power should stay close to the land and communities
-3. **Verifiability** — Claims of restoration must be auditable
-4. **Inclusivity** — Accessible to non-crypto-native participants
-5. **Fail-safe** — Mechanisms to protect against capture or mission drift
+1. **影響優先於投機** — 聚焦真實生態結果
+2. **在地主權** — 決策權應盡量接近土地與社群
+3. **可驗證性** — 復育主張必須可被稽核
+4. **包容性** — 對非加密原生參與者亦應可及
+5. **安全機制** — 防範被俘獲或偏離使命的機制
 
-## Early Ideas to Explore
+## 早期可探索的構想
 
-- Ecological credit systems linked to verified outcomes (not just carbon)
-- Quadratic or conviction voting for project prioritization
-- Multi-stakeholder councils (scientists, local communities, funders, stewards)
-- Integration with existing conservation organizations rather than replacement
+- 與已驗證成果連結的生態信用系統（不僅限於碳）
+- 用於專案優先排序的二次方或信念投票
+- 多方利害關係人理事會（科學家、在地社群、資助者、守護者）
+- 與現有保育組織整合，而非取代
 
-## Open Questions
+## 開放問題
 
-- How to measure and verify complex ecosystem recovery reliably and affordably?
-- How to balance global coordination with local autonomy?
-- What legal wrappers work best in different jurisdictions?
+- 如何可靠且經濟地測量與驗證複雜的生態系統復育？
+- 如何平衡全球協調與在地自治？
+- 在不同司法管轄區中，何種法律包裝最合適？
 
-This is an exploration space. All ideas are provisional.
+這是一個探索空間。所有構想皆為暫定。
