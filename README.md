@@ -4,6 +4,8 @@
 
 > Vietnamese original concept: *Phục hồi hệ sinh thái vũ trụ*
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ---
 
 ## Vision
@@ -16,43 +18,51 @@ This repository explores practical and theoretical approaches to **ecosystem res
 - Explore long-term pathways for spreading thriving ecosystems into the cosmos ("greening the universe")
 - Combine science, open-source engineering, and collaborative stewardship
 
+Read the full vision → [docs/VISION.md](docs/VISION.md)
+
 ---
 
-## Project Structure (Planned)
+## Repository Structure
 
 ```
 cosmic-ecosystem-restoration/
-├── docs/                  # Research notes, papers, frameworks
+├── docs/                  # Research notes, vision, related projects
+│   ├── VISION.md
+│   └── RELATED_PROJECTS.md
 ├── models/                # Simulation & ecological models
 ├── blueprints/            # Practical restoration plans (city, biome, planetary)
 ├── tools/                 # Scripts, software, monitoring tools
 ├── governance/            # DAO / collaborative decision frameworks
-└── resources/             # Curated links, datasets, references
+├── resources/             # Curated links, datasets, references
+├── CONTRIBUTING.md
+├── LICENSE
+└── README.md
 ```
 
 ---
 
 ## Getting Started
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/kakashijkakx/cosmic-ecosystem-restoration.git
-   cd cosmic-ecosystem-restoration
-   ```
+```bash
+git clone https://github.com/kakashijkakx/cosmic-ecosystem-restoration.git
+cd cosmic-ecosystem-restoration
+```
 
-2. Explore the folders and contribute ideas, code, or documentation.
+Explore the folders and start contributing!
 
 ---
 
 ## Contributing
 
-Contributions are welcome! Whether you bring ecological knowledge, code, design, data, or vision — feel free to open issues or pull requests.
+We welcome contributions of all kinds — research, code, blueprints, ideas, and translations.
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a Pull Request.
 
 ---
 
 ## License
 
-This project is open source. License to be decided (suggested: MIT or CC-BY-SA).
+This project is released under the [MIT License](LICENSE).
 
 ---
 
