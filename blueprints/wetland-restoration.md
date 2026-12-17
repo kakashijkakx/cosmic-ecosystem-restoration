@@ -1,53 +1,53 @@
-# Wetland Restoration Blueprint — Draft
+# 濕地復育藍圖 — 草稿
 
-**Status:** Early draft  
-**Ecosystem type:** Freshwater and coastal wetlands  
-**Goal:** Restore hydrological function, biodiversity, and ecosystem services
+**狀態：** 早期草稿  
+**生態系統類型：** 淡水與沿海濕地  
+**目標：** 恢復水文功能、生物多樣性與生態系統服務
 
-## Why Wetlands Matter
+## 為何濕地重要
 
-Wetlands provide flood control, water purification, carbon storage, and critical habitat. They are among the most threatened and most valuable ecosystems on Earth.
+濕地提供洪水控制、水質淨化、碳儲存與關鍵棲地。它們是地球上最受威脅，也最具價值的生態系統之一。
 
-## Key Steps (High-Level)
+## 主要步驟（高層次）
 
-1. **Assessment**
-   - Historical ecology and current condition
-   - Hydrology (water source, flow, seasonality)
-   - Soil and sediment analysis
-   - Existing biodiversity and invasive species
+1. **評估**
+   - 歷史生態與現況
+   - 水文（水源、流量、季節性）
+   - 土壤與沉積物分析
+   - 現有生物多樣性與入侵物種
 
-2. **Hydrological Restoration**
-   - Reconnect to natural water flows
-   - Remove or modify drainage structures
-   - Restore topography and micro-habitats
+2. **水文復育**
+   - 重新連接自然水流
+   - 移除或修改排水結構
+   - 恢復地形與微棲地
 
-3. **Vegetation Recovery**
-   - Prefer natural regeneration where possible
-   - Assisted planting of native species when needed
-   - Control of invasive plants
+3. **植被恢復**
+   - 盡可能優先自然再生
+   - 必要時進行原生種輔助種植
+   - 控制入侵植物
 
-4. **Wildlife Support**
-   - Create habitat diversity (open water, emergent, forested)
-   - Protect buffer zones
-   - Monitor key species
+4. **野生動物支持**
+   - 創造棲地多樣性（開闊水域、挺水、森林濕地）
+   - 保護緩衝區
+   - 監測關鍵物種
 
-5. **Long-term Stewardship**
-   - Community involvement and education
-   - Adaptive management based on monitoring
-   - Legal and funding protection
+5. **長期守護**
+   - 社區參與與教育
+   - 基於監測的適應性管理
+   - 法律與資金保護
 
-## Success Indicators
+## 成功指標
 
-- Return of native wetland plant communities
-- Improved water quality parameters
-- Presence of indicator wildlife species
-- Stable or increasing carbon storage
-- Community engagement and local benefits
+- 原生濕地植物群落的回歸
+- 水質參數改善
+- 指標野生動物物種的出現
+- 碳儲存穩定或增加
+- 社區參與與在地效益
 
-## References & Further Reading
+## 參考資料與延伸閱讀
 
-Add peer-reviewed papers, successful case studies, and practical manuals here.
+請在此加入同儕審查論文、成功案例與實務手冊。
 
 ---
 
-Contributions welcome.
+歡迎貢獻。
