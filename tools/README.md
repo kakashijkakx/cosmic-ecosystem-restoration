@@ -1,13 +1,13 @@
-# Tools
+# 工具
 
-Scripts, software utilities, and monitoring tools that support ecosystem restoration work.
+支持生態系統復育工作的腳本、軟體工具與監測工具。
 
-## Ideas for Tools
+## 工具構想
 
-- Data processing for remote sensing / satellite imagery
-- Simple dashboards for tracking restoration metrics
-- Carbon sequestration calculators
-- Biodiversity monitoring helpers
-- Automation scripts for data collection or reporting
+- 遙感 / 衛星影像的數據處理
+- 追蹤復育指標的簡單儀表板
+- 碳固存計算器
+- 生物多樣性監測輔助工具
+- 數據收集或報告的自動化腳本
 
-Contributions can be in any language. Please include a short README for each tool explaining purpose and usage.
+可使用任何語言貢獻。請為每個工具附上簡短 README，說明用途與使用方式。
