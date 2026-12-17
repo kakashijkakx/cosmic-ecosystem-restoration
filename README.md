@@ -18,7 +18,8 @@ This repository explores practical and theoretical approaches to **ecosystem res
 - Explore long-term pathways for spreading thriving ecosystems into the cosmos ("greening the universe")
 - Combine science, open-source engineering, and collaborative stewardship
 
-Read the full vision → [docs/VISION.md](docs/VISION.md)
+**Full vision** → [docs/VISION.md](docs/VISION.md)  
+**Roadmap** → [docs/ROADMAP.md](docs/ROADMAP.md)
 
 ---
 
@@ -26,43 +27,52 @@ Read the full vision → [docs/VISION.md](docs/VISION.md)
 
 ```
 cosmic-ecosystem-restoration/
-├── docs/                  # Research notes, vision, related projects
+├── docs/
 │   ├── VISION.md
+│   ├── ROADMAP.md
 │   └── RELATED_PROJECTS.md
-├── models/                # Simulation & ecological models
-├── blueprints/            # Practical restoration plans (city, biome, planetary)
-├── tools/                 # Scripts, software, monitoring tools
-├── governance/            # DAO / collaborative decision frameworks
-├── resources/             # Curated links, datasets, references
+├── blueprints/
+│   ├── regenerative-city-kit.md
+│   └── wetland-restoration.md
+├── models/
+│   └── simple-recovery-notes.md
+├── tools/
+├── governance/
+│   └── DAO-ideas.md
+├── resources/
+│   └── LINKS.md
+├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
+├── .gitignore
 └── README.md
 ```
 
 ---
 
-## Getting Started
+## Quick Start
 
 ```bash
 git clone https://github.com/kakashijkakx/cosmic-ecosystem-restoration.git
 cd cosmic-ecosystem-restoration
 ```
 
-Explore the folders and start contributing!
+Explore the folders. Start with `docs/VISION.md` and the sample blueprints.
 
 ---
 
 ## Contributing
 
-We welcome contributions of all kinds — research, code, blueprints, ideas, and translations.
+We welcome research, code, blueprints, ideas, translations, and constructive discussion.
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a Pull Request.
+- Read [CONTRIBUTING.md](CONTRIBUTING.md)
+- Follow the [Code of Conduct](CODE_OF_CONDUCT.md)
 
 ---
 
 ## License
 
-This project is released under the [MIT License](LICENSE).
+Released under the [MIT License](LICENSE).
 
 ---
 
