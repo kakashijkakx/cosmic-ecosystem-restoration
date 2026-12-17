@@ -1,31 +1,31 @@
-# Roadmap
+# 發展路線圖
 
-## Phase 1 — Foundation (Current)
-- [x] Repository structure and core documentation
-- [x] Vision and principles
-- [x] Contribution guidelines and Code of Conduct
-- [ ] Collect high-quality open resources and references
-- [ ] First practical blueprints (city + biome level)
+## 第一階段 — 基礎建設（目前）
+- [x] 建立專案結構與核心文件
+- [x] 願景與原則
+- [x] 貢獻指南與行為準則
+- [ ] 蒐集高品質開放資源與參考資料
+- [ ] 完成第一批實務藍圖（城市與生物群系層級）
 
-## Phase 2 — Knowledge Base
-- [ ] Expand `docs/` with summaries of key restoration science
-- [ ] Curate datasets and remote-sensing resources
-- [ ] Document successful real-world restoration case studies
-- [ ] Build a living glossary of regenerative concepts
+## 第二階段 — 知識庫
+- [ ] 擴充 `docs/`，加入關鍵復育科學摘要
+- [ ] 整理數據集與遙感資源
+- [ ] 記錄成功的真實世界復育案例
+- [ ] 建立再生概念的動態詞彙表
 
-## Phase 3 — Tools & Models
-- [ ] Simple ecological simulation examples
-- [ ] Carbon / biodiversity monitoring helpers
-- [ ] Templates for impact tracking
+## 第三階段 — 工具與模型
+- [ ] 簡單生態模擬範例
+- [ ] 碳 / 生物多樣性監測輔助工具
+- [ ] 影響追蹤範本
 
-## Phase 4 — Governance & Scale
-- [ ] Explore decentralized funding and verification models
-- [ ] Draft ethical guidelines for large-scale interventions
-- [ ] Connect with existing planetary restoration networks
+## 第四階段 — 治理與規模化
+- [ ] 探索去中心化資金與驗證模式
+- [ ] 起草大規模干預的倫理準則
+- [ ] 連結現有行星復育網絡
 
-## Phase 5 — Cosmic Horizon
-- [ ] Conceptual frameworks for extraterrestrial ecosystem design
-- [ ] Ethical discussion papers on "greening the universe"
-- [ ] Lessons from Earth applied to space habitats
+## 第五階段 — 宇宙視野
+- [ ] 地外生態系統設計的概念框架
+- [ ] 「綠化宇宙」的倫理討論文件
+- [ ] 將地球經驗應用於太空棲息地
 
-This roadmap is living. Open an Issue or PR to propose changes.
+本路線圖為動態文件。歡迎透過 Issue 或 Pull Request 提出修改建議。
