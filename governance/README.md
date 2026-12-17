@@ -1,13 +1,13 @@
-# Governance
+# 治理
 
-Frameworks for collaborative decision-making, funding, and stewardship of restoration efforts.
+用於協作決策、資金與復育工作守護的框架。
 
-## Topics
+## 主題
 
-- DAO designs for funding and verifying restoration projects
-- Community governance models for bioregional stewardship
-- Transparent impact verification and reward systems
-- Ethical guidelines for large-scale ecological interventions
-- Coordination mechanisms between local and planetary efforts
+- 用於資助與驗證復育專案的 DAO 設計
+- 生物區域守護的社區治理模式
+- 透明的影響驗證與獎勵系統
+- 大規模生態干預的倫理準則
+- 在地與行星層級努力之間的協調機制
 
-Open discussion and proposals are encouraged via Issues and Pull Requests.
+歡迎透過 Issues 與 Pull Requests 進行開放討論與提案。
