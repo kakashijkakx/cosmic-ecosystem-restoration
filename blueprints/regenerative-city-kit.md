@@ -1,69 +1,69 @@
-# Regenerative City Kit — Draft Blueprint
+# 再生城市工具包 — 草稿藍圖
 
-**Status:** Early draft / template  
-**Scale:** Neighborhood to mid-size city  
-**Goal:** Transform urban areas into net-positive contributors to local ecosystems
+**狀態：** 早期草稿 / 範本  
+**尺度：** 社區至中型城市  
+**目標：** 將都市地區轉化為對在地生態系統有淨正向貢獻的區域
 
-## 1. Core Objectives
+## 1. 核心目標
 
-- Rebuild soil health and urban biodiversity
-- Restore local water cycles (infiltration, retention, purification)
-- Increase food production within the city boundary
-- Reduce heat island effect and improve air quality
-- Create meaningful human–nature connection
+- 重建土壤健康與都市生物多樣性
+- 恢復在地水循環（滲透、滯留、淨化）
+- 提高城市邊界內的糧食生產
+- 降低熱島效應並改善空氣品質
+- 創造有意義的人與自然連結
 
-## 2. Key Intervention Layers
+## 2. 主要介入層面
 
-### Soil & Green Infrastructure
-- Convert impermeable surfaces where possible
-- Create soil-building programs (compost, biochar, mycorrhizae)
-- Plant multi-layered urban forests and food forests
-- Establish pollinator corridors
+### 土壤與綠色基礎設施
+- 盡可能轉換不透水表面
+- 建立土壤建構計畫（堆肥、生物炭、菌根）
+- 種植多層次都市森林與食物森林
+- 建立傳粉者廊道
 
-### Water
-- Rain gardens, bioswales, and permeable paving
-- Constructed wetlands for greywater and stormwater
-- Daylighting buried streams where feasible
-- Rainwater harvesting at building scale
+### 水
+- 雨水花園、生物溝與透水鋪面
+- 用於灰水與雨水的人工濕地
+- 在可行處重新顯露被埋藏的溪流
+- 建築尺度的雨水收集
 
-### Food Systems
-- Community gardens and allotments
-- Rooftop and vertical farming support
-- Local seed libraries and perennial food plants
-- Composting networks
+### 糧食系統
+- 社區菜園與分配園
+- 屋頂與垂直農業支持
+- 在地種子庫與多年生食用植物
+- 堆肥網絡
 
-### Energy & Materials
-- Prioritize regenerative and circular material flows
-- Support distributed renewable energy with ecological co-benefits
-- Reduce embodied carbon in new construction
+### 能源與材料
+- 優先採用再生與循環材料流動
+- 支持具生態共益的分散式再生能源
+- 降低新建工程的隱含碳
 
-### Governance & Culture
-- Bioregional thinking and local stewardship groups
-- Participatory design processes
-- Education and citizen science programs
-- Long-term monitoring of ecological indicators
+### 治理與文化
+- 生物區域思維與在地守護團體
+- 參與式設計過程
+- 教育與公民科學計畫
+- 生態指標的長期監測
 
-## 3. Suggested Metrics
+## 3. 建議指標
 
-- % permeable surface area
-- Soil organic carbon levels
-- Native plant and pollinator diversity
-- Local food production volume
-- Urban heat island intensity
-- Community participation rates
+- 透水表面比例
+- 土壤有機碳含量
+- 原生植物與傳粉者多樣性
+- 在地糧食生產量
+- 都市熱島強度
+- 社區參與率
 
-## 4. Implementation Notes
+## 4. 實施注意事項
 
-Start with pilot neighborhoods. Measure, learn, adapt, then scale.  
-Collaborate with existing municipal plans, indigenous knowledge holders, and local communities.
+從示範社區開始。測量、學習、調整，然後擴大。  
+與現有市政計畫、原住民知識持有者及在地社群合作。
 
-## 5. Next Steps for Contributors
+## 5. 貢獻者後續步驟
 
-- Expand each section with concrete techniques and case studies
-- Add cost/benefit estimates
-- Link to open datasets and design tools
-- Translate into other languages
+- 以具體技術與案例擴充各章節
+- 加入成本效益估算
+- 連結開放數據集與設計工具
+- 翻譯成其他語言
 
 ---
 
-*This is a living document. Improve it via Pull Requests.*
+*本文件為動態文件。歡迎透過 Pull Request 改進。*
